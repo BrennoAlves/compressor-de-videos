@@ -6,10 +6,11 @@ __pycache__/
 .DS_Store
 
 # Saídas e dados locais
-videos/
+videos/*
+!videos/.gitkeep
 videos_test/
-compactados/
+compactados/*
+!compactados/.gitkeep
 compactados_test/
 compressao_log.txt
 *.log
-

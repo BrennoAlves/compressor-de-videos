@@ -71,5 +71,7 @@ opções:
 ## Estrutura do projeto
 - `compressor.py` — script principal com autodetecção e barra de progresso.
 - `run.sh` — atalho para execução com caminhos relativos.
-- `videos/` — coloque seus vídeos aqui (opcional).
-- `compactados/` — saída padronizada (criada automaticamente).
+- `videos/` — pasta de entrada (mantida no repositório com `.gitkeep`).
+- `compactados/` — pasta de saída (mantida com `.gitkeep`).
+
+Observação: as pastas `videos/` e `compactados/` já estão no repositório como vazias (via `.gitkeep`) para facilitar o uso. O script também cria a pasta de saída automaticamente se ela não existir. O arquivo de log `compressao_log.txt` não é versionado.
